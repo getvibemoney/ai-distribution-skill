@@ -10,5 +10,5 @@
     <text x="170" y="140">llms.txt · .md pages</text><text x="480" y="140">/mcp server</text>
     <text x="790" y="140">registry · directories</text><text x="1105" y="140">tool calls · referrals</text>
   </g>
-  <g fill="#6B4CFF"><path d="M308 110l30-12v24z"/><path d="M618 110l30-12v24z"/><path d="M928 110l30-12v24z"/></g>
+  <g fill="#6B4CFF"><path d="M342 110l-30-12v24z"/><path d="M652 110l-30-12v24z"/><path d="M962 110l-30-12v24z"/></g>
 </svg>
