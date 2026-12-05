@@ -72,4 +72,4 @@ Re-run the three checks after every deploy. Measure tool calls in the server log
 
 
 ---
-Made by [GetVibeMoney](https://getvibemoney.com/?utm_source=github&utm_medium=skill&utm_campaign=ai-distribution): founder interviews with verified revenue. A live MCP example lives at `https://getvibemoney.com/mcp`.
+Made by [GetVibeMoney](https://getvibemoney.com/?utm_source=github&utm_medium=skill&utm_campaign=ai-distribution): founder interviews with verified revenue.
