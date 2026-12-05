@@ -1,0 +1,5 @@
+{
+  "name": "ai-distribution",
+  "owner": { "name": "GetVibeMoney" },
+  "plugins": [{ "name": "ai-distribution", "source": "./", "description": "Get your product used inside AI assistants and MCP directories." }]
+}

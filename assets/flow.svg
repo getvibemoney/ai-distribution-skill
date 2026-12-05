@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="220" viewBox="0 0 1280 220" font-family="Inter,Segoe UI,Arial,sans-serif">
+  <rect width="1280" height="220" rx="24" fill="#0B0B10"/>
+  <g font-size="28" font-weight="700" fill="#EDEDF2" text-anchor="middle">
+    <rect x="40" y="50" width="260" height="120" rx="16" fill="#121219" stroke="#2A2A36"/><text x="170" y="105">1 · Readable</text>
+    <rect x="350" y="50" width="260" height="120" rx="16" fill="#121219" stroke="#2A2A36"/><text x="480" y="105">2 · Callable</text>
+    <rect x="660" y="50" width="260" height="120" rx="16" fill="#121219" stroke="#2A2A36"/><text x="790" y="105">3 · Listed</text>
+    <rect x="970" y="50" width="270" height="120" rx="16" fill="#121219" stroke="#2A2A36"/><text x="1105" y="105">4 · Measured</text>
+  </g>
+  <g font-size="20" fill="#9A9AA8" text-anchor="middle">
+    <text x="170" y="140">llms.txt · .md pages</text><text x="480" y="140">/mcp server</text>
+    <text x="790" y="140">registry · directories</text><text x="1105" y="140">tool calls · referrals</text>
+  </g>
+  <g fill="#6B4CFF"><path d="M308 110l30-12v24z"/><path d="M618 110l30-12v24z"/><path d="M928 110l30-12v24z"/></g>
+</svg>
