@@ -13,6 +13,12 @@ Readable  →  Callable  →  Listed  →  Measured
 llms.txt     /mcp          registries   tool calls, AI referrals
 ```
 
+## 0. Is it time? (decide before building)
+A server with nothing to answer is an empty shop window: big directories review usefulness and reject it,
+and a weak first listing is hard to fix. Ship the MCP when real content exists (for a catalog: ~10+ real
+items; for Claude and ChatGPT directories: enough that every tool returns something useful). Until then do
+only the cheap layer: llms.txt, .md pages, robots, webmaster verification, and park the code in a branch.
+
 ## 1. Audit (read only, 2 min)
 ```
 node check.mjs site https://example.com        # llms.txt, robots lets AI bots in, .md pages
@@ -37,6 +43,9 @@ s.registerTool('search_items', { description: '…what, for whom, returns links'
 const t = new WebStandardStreamableHTTPServerTransport({ sessionIdGenerator: undefined, enableJsonResponse: true });
 await s.connect(t); return t.handleRequest(request);   // route: ALL /mcp
 ```
+- Useful, not junk (pattern of Postiz, Product Hunt, Calendly, TrustMRR): a no-login read tier first;
+  cover one real task end to end, not only lookup; write actions (apply, book, subscribe) return a
+  prefilled link or a draft the person confirms, never a silent write; small, cached, bounded answers.
 - Verify it with `node check.mjs mcp <url>` and with `npx @modelcontextprotocol/inspector`.
 - Open-source the server: public repo, MIT licence, one-click deploy in the README. Every copy someone else deploys links to you.
 
@@ -52,6 +61,10 @@ Go big first. Find the current submit page with a web search; never guess a form
 | 5 | Smithery, Glama, mcp.so, PulseMCP, Composio, Cursor directory | sign in with GitHub, add the URL |
 | 6 | awesome-mcp-servers lists | one pull request each |
 | 7 | Rank check | mcptop.com |
+
+Listing in the MCP Registry does **not** put you inside Claude or ChatGPT: each has its own submission
+(Claude: paid plan, developer portal, every tool needs `title` + `readOnlyHint`/`destructiveHint`, tested in
+MCP Inspector and as a custom connector). Russian-speaking audience: check Yandex Alice AI plugins.
 
 `server.json` for a remote server:
 ```json

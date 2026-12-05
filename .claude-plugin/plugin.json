@@ -3,7 +3,7 @@
   "description": "Get your product used inside Claude, ChatGPT, Perplexity and MCP directories: audit, thin MCP server, listings, tracking.",
   "version": "1.0.0",
   "author": { "name": "GetVibeMoney", "url": "https://getvibemoney.com" },
-  "homepage": "https://github.com/ogmio113/ai-distribution-skill",
+  "homepage": "https://github.com/getvibemoney/ai-distribution-skill",
   "license": "MIT",
   "keywords": ["mcp", "distribution", "growth", "skills", "llms.txt", "geo"]
 }

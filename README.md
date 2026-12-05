@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/ogmio113/ai-distribution-skill"><img alt="AI distribution — agent skill" src="assets/banner.svg" width="100%"></a>
+  <a href="https://github.com/getvibemoney/ai-distribution-skill"><img alt="AI distribution — agent skill" src="assets/banner.svg" width="100%"></a>
 </p>
 
 <div align="center">
@@ -60,8 +60,8 @@ node check.mjs registry example                # ✅ official MCP Registry: com.
 
 | Agent | Command |
 |---|---|
-| Claude Code (plugin) | `/plugin marketplace add ogmio113/ai-distribution-skill` then `/plugin install ai-distribution` |
-| Any agent (Claude Code, Codex, Cursor, Gemini CLI…) | `npx skills add ogmio113/ai-distribution-skill` |
+| Claude Code (plugin) | `/plugin marketplace add getvibemoney/ai-distribution-skill` then `/plugin install ai-distribution` |
+| Any agent (Claude Code, Codex, Cursor, Gemini CLI…) | `npx skills add getvibemoney/ai-distribution-skill` |
 | Manual | copy `skills/ai-distribution/` into `~/.claude/skills/` (or `~/.agents/skills/`) |
 | claude.ai | zip `skills/ai-distribution/` → Settings → Capabilities → Skills → Upload |
 
