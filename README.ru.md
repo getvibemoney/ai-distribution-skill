@@ -26,4 +26,4 @@ npx skills add ogmio113/ai-distribution-skill
 
 В Claude Code плагин ставится так: `/plugin marketplace add ogmio113/ai-distribution-skill`.
 
-Лицензия MIT. Пример работы: [GetVibeMoney](https://getvibemoney.com).
+Лицензия MIT. Пример работы: [GetVibeMoney](https://getvibemoney.com/?utm_source=github&utm_medium=readme&utm_campaign=ai-distribution).

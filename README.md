@@ -19,7 +19,8 @@
   <a href="#what-it-does">What it does</a> ·
   <a href="#where-to-list">Where to list</a> ·
   <a href="#live-example">Live example</a> ·
-  <a href="README.ru.md">По-русски</a>
+  <a href="README.ru.md">По-русски</a> ·
+  <a href="https://getvibemoney.com/?utm_source=github&utm_medium=readme&utm_campaign=ai-distribution"><b>GetVibeMoney</b></a>
 </p>
 
 ---
@@ -81,7 +82,7 @@ The skill never submits anything on its own. Every listing is public, so it asks
 
 ## Live example
 
-[GetVibeMoney](https://getvibemoney.com), a database of founder interviews with verified revenue, was built with this skill.
+[GetVibeMoney](https://getvibemoney.com/?utm_source=github&utm_medium=readme&utm_campaign=ai-distribution), a database of founder interviews with verified revenue, was built with this skill.
 Its `/mcp` endpoint is about 60 lines and exposes `search_cases`, `get_case` and `calculate`. All three reuse the site's own
 JSON-API filters, Markdown pages and calculators.
 
